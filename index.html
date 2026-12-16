@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anima3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#inicio" class="logo" data-target="inicio">
+            Anima<span class="logo__3d">3D</span>
+        </a>
+
+        <nav class="nav">
+            <button class="nav__btn nav__btn--active" data-target="inicio">
+                Inicio
+            </button>
+            <button class="nav__btn" data-target="temas">
+                Técnicas
+            </button>
+            <button class="nav__btn" data-target="modelos">
+                Modelos
+            </button>
+            <button class="nav__btn" data-target="acerca">
+                Acerca de
+            </button>
+        </nav>
+    </header>
+
+
+
+    <main class="main">
+
+        <section id="inicio" class="tab tab--inicio tab--active">
+
+            <div class="hero">
+                <div class="hero__texto">
+                    <h1 class="hero__titulo">Aprender</h1>
+                    <h1 class="hero__titulo">Animación 3D</h1>
+                    <h1 class="hero__titulo">
+                        con <span class="hero__marca">Anima3D</span>
+                    </h1>
+                </div>
+
+                <div class="hero__imagen">
+                    <img
+                        class="hero__img"
+                        src="fotos/cubos.png"
+                        alt="3D con ejes de transformación">
+                </div>
+
+                <div class="hero__puntos">
+                    <span class="punto"></span>
+                    <span class="punto"></span>
+                    <span class="punto"></span>
+                </div>
+            </div>
+
+
+            <div class="temas-mini">
+                <p class="temas-mini__label">Temas:</p>
+
+                <div class="temas-mini__lista">
+                    <button class="tema-card tema-card--mini" data-target="materiales">
+                        <img class="tema-card__icono" src="fotos/texturas.png" alt="">
+                        <span class="tema-card__nombre">Materiales y texturas</span>
+                    </button>
+
+                    <button class="tema-card tema-card--mini" data-target="keyframe">
+                        <img class="tema-card__icono" src="fotos/Keyframe.png" alt="">
+                        <span class="tema-card__nombre">Keyframe</span>
+                    </button>
+
+                    <button class="tema-card tema-card--mini" data-target="fisica">
+                        <img class="tema-card__icono" src="fotos/fisicas.png" alt="">
+                        <span class="tema-card__nombre">Física</span>
+                    </button>
+
+                    <button class="tema-card tema-card--mini" data-target="rigging">
+                        <img class="tema-card__icono" src="fotos/riggingn.png" alt="">
+                        <span class="tema-card__nombre">Rigging</span>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <section id="temas" class="tab tab--temas">
+
+            <div class="temas">
+                <div class="temas__grid">
+                    <button class="tema-card tema-card--grande" data-descripcion="materiales">
+                        <img class="tema-card__icono" src="fotos/texturas.png" alt="">
+                        <span class="tema-card__nombre">Materiales y texturas</span>
+                    </button>
+
+                    <button class="tema-card tema-card--grande" data-descripcion="fisica">
+                        <img class="tema-card__icono" src="fotos/fisicas.png" alt="">
+                        <span class="tema-card__nombre">Física</span>
+                    </button>
+
+                    <button class="tema-card tema-card--grande" data-descripcion="keyframe">
+                        <img class="tema-card__icono" src="fotos/Keyframe.png" alt="">
+                        <span class="tema-card__nombre">Keyframe</span>
+                    </button>
+
+                    <button class="tema-card tema-card--grande" data-descripcion="rigging">
+                        <img class="tema-card__icono" src="fotos/riggingn.png" alt="">
+                        <span class="tema-card__nombre">Rigging</span>
+                    </button>
+                </div>
+
+
+                <aside class="temas__panel">
+                    <h3 class="panel__titulo">Descripción del tema</h3>
+
+                    <p class="panel__tema">
+                        Tema:
+                        <span class="panel__tema-nombre">Materiales y texturas</span>
+                    </p>
+
+                    <p class="panel__texto">
+                        Técnica que permite definir la apariencia visual de los objetos 3D mediante materiales, colores y texturas.
+                    </p>
+
+                    <ul class="panel__lista">
+                        <li class="panel__item">Materiales</li>
+                        <li class="panel__item">Texturas</li>
+                        <li class="panel__item">Color y apariencia</li>
+                    </ul>
+
+                    <button class="panel__ir" data-target="materiales">
+                        Ver tema
+                    </button>
+                </aside>
+            </div>
+
+        </section>
+
+
+
+        <section id="materiales" class="tab">
+
+            <div class="contenido contenido--leccion">
+
+                
+                <div class="contenido__texto">
+                    <h2 class="contenido__titulo">Materiales y texturas</h2>
+                    <p class="contenido__descripcion">
+                        Selecciona un apartado para ver su video explicativo y el procedimiento paso a paso en Blender.
+                    </p>
+
+                    <div class="subtemas" id="botones-materiales">
+                        <button class="subtema__btn subtema__btn--activo" data-subtema="mat-materiales">
+                            Materiales
+                        </button>
+                        <button class="subtema__btn" data-subtema="mat-texturas">
+                            Texturas
+                        </button>
+                        <button class="subtema__btn" data-subtema="mat-color">
+                            Color y apariencia
+                        </button>
+                    </div>
+                </div>
+
+  
+                <div class="contenido__media">
+
+       
+                    <article class="leccion-panel leccion-panel--activa" id="mat-materiales">
+                        <h3 class="leccion-panel__titulo">Materiales</h3>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-materiales"
+                                    data-video="videostextura/color.mp4">
+                                Video 1: Crear y aplicar un material básico
+                            </button>
+                            <button class="video__btn"
+                                    data-visor-video="reproductor-materiales"
+                                    data-video="videostextura/cambioscolorcaras.mp4">
+                                Video 2: Separar colores por caras o extrusiones
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-materiales">
+                            <video src="videostextura/color.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>Video 1: Cómo crear y aplicar un material básico en Blender</h4>
+                            <ol>
+                                <li><strong>Agregar la forma:</strong> Agrega un cubo o una esfera en la escena y selecciónalo.</li>
+                                <li><strong>Abrir propiedades de material:</strong> Entra a la pestaña <strong>Material Properties</strong> (icono de esfera).</li>
+                                <li><strong>Crear el material:</strong> Presiona el botón <strong>New</strong> para generar un material nuevo.</li>
+                                <li><strong>Ajustar color y superficie:</strong> En <strong>Principled BSDF</strong>, cambia <strong>Base Color</strong> y ajusta <strong>Roughness</strong> o <strong>Metallic</strong>.</li>
+                                <li><strong>Comprobar resultado:</strong> Cambia la vista del viewport a <strong>Material Preview</strong>.</li>
+                            </ol>
+
+                            <h4>Video 2: Cómo separar colores por caras o extrusiones</h4>
+                            <ol>
+                                <li><strong>Crear ranuras de material:</strong> En <strong>Material Properties</strong>, agrega varios espacios con <strong>+</strong> y crea un material distinto para cada color.</li>
+                                <li><strong>Seleccionar caras:</strong> Pasa a <strong>Edit Mode</strong> (<code>Tab</code>) y activa <strong>Face Select</strong>.</li>
+                                <li><strong>Asignar por zona:</strong> Selecciona las caras o extrusiones deseadas, elige el material en la lista y haz clic en <strong>Assign</strong>.</li>
+                                <li><strong>Separar geometría (opcional):</strong> Si necesitas un objeto independiente, presiona <code>P &gt; Selection</code>.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+          
+                    <article class="leccion-panel" id="mat-texturas">
+                        <h3 class="leccion-panel__titulo">Texturas</h3>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-texturas"
+                                    data-video="videostextura/colocartexturas.mp4">
+                                Video: Aplicar texturas en Blender
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-texturas">
+                            <video src="videostextura/colocartexturas.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>¿Cómo aplicar una textura de imagen?</h4>
+                            <p>
+                                Las texturas permiten añadir detalles visuales complejos (madera, metal, ladrillo o patrones) sin aumentar la geometría del modelo.
+                            </p>
+                            <ol>
+                                <li>Selecciona el objeto y abre el editor <strong>Shader Editor</strong> o la pestaña <strong>Shading</strong>.</li>
+                                <li>Agrega un nodo <strong>Image Texture</strong> (<code>Shift + A &gt; Texture &gt; Image Texture</code>).</li>
+                                <li>Haz clic en <strong>Open</strong> para cargar la imagen de textura y conecta su salida <strong>Color</strong> al <strong>Base Color</strong> del <strong>Principled BSDF</strong>.</li>
+                                <li>Ajusta el mapeo UV en <strong>UV Editing</strong> si necesitas escalar o acomodar la textura sobre las caras.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+
+<article class="leccion-panel" id="mat-color">
+    <h3 class="leccion-panel__titulo">Color y apariencia</h3>
+
+    <div class="lista-videos">
+        <button class="video__btn video__btn--activo"
+                data-visor-video="reproductor-color"
+                data-video="videostextura/metallic.mp4"
+                data-color-detalle="detalle-metallic">
+            Video 1: Metallic
+        </button>
+
+        <button class="video__btn"
+                data-visor-video="reproductor-color"
+                data-video="videostextura/roughness.mp4"
+                data-color-detalle="detalle-roughness">
+            Video 2: Roughness
+        </button>
+
+        <button class="video__btn"
+                data-visor-video="reproductor-color"
+                data-video="videostextura/emission.mp4"
+                data-color-detalle="detalle-emission">
+            Video 3: Emission
+        </button>
+    </div>
+
+    <div class="reproductor" id="reproductor-color">
+        <video src="videostextura/metallic.mp4" controls playsinline preload="metadata"></video>
+    </div>
+
+    <div class="explicacion-leccion color-detalle color-detalle--activo" id="detalle-metallic">
+        <h4>1. Metallic</h4>
+        <p>
+            Controla qué tanto se comporta una superficie como metal frente a la luz y el entorno.
+        </p>
+        <ol>
+            <li><strong>Valores cercanos a <code>1.0</code>:</strong> Simulan superficies metálicas (como acero, oro o aluminio), tiñendo los reflejos con el color base del material.</li>
+            <li><strong>Valores cercanos a <code>0.0</code>:</strong> Corresponden a materiales no metálicos o dieléctricos (plásticos, madera, telas, piedra), donde los reflejos mantienen el color de la luz que incide.</li>
+        </ol>
+    </div>
+
+
+    <div class="explicacion-leccion color-detalle" id="detalle-roughness">
+        <h4>2. Roughness</h4>
+        <p>
+            Determina qué tan nítida o difusa es la reflexión en la superficie del objeto 3D.
+        </p>
+        <ol>
+            <li><strong>Valores bajos (cerca de <code>0.0</code>):</strong> Generan acabados lisos y pulidos, con reflejos nítidos tipo espejo o vidrio.</li>
+            <li><strong>Valores altos (cerca de <code>1.0</code>):</strong> Dispersan la luz y producen acabados mates o desgastados, suavizando los brillos.</li>
+        </ol>
+    </div>
+
+
+    <div class="explicacion-leccion color-detalle" id="detalle-emission">
+        <h4>3. Emission</h4>
+        <p>
+            Permite que el material emita luz propia en la escena, ideal para pantallas, luces indicadoras o efectos de neón.
+        </p>
+        <ol>
+            <li><strong>Color y fuerza (Strength):</strong> Define el tono de la luz emitida y la intensidad con la que ilumina los alrededores o destaca en el render.</li>
+            <li><strong>Uso en escenas:</strong> Ayuda a resaltar detalles en zonas oscuras sin depender únicamente de lámparas externas.</li>
+        </ol>
+    </div>
+</article>
+
+                </div>
+               
+
+            </div>
+           
+
+        </section>
+      
+
+
+
+<section id="keyframe" class="tab">
+
+            <div class="contenido contenido--leccion">
+
+                <div class="contenido__texto">
+                    <h2 class="contenido__titulo">Animación por Keyframe</h2>
+                    <p class="contenido__descripcion">
+                        Los keyframes permiten definir cambios de posición, rotación y escala en momentos específicos de la línea de tiempo.
+                    </p>
+
+                    <div class="subtemas" id="botones-keyframe">
+                        <button class="subtema__btn subtema__btn--activo" data-subtema="kf-fotogramas">
+                            Fotogramas clave
+                        </button>
+                        <button class="subtema__btn" data-subtema="kf-interpolacion">
+                            Interpolación
+                        </button>
+                    </div>
+                </div>
+
+                <div class="contenido__media">
+
+                    <article class="leccion-panel leccion-panel--activa" id="kf-fotogramas">
+                        <h3 class="leccion-panel__titulo">Fotogramas clave</h3>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe"
+                                 data-modelo="Keyframe/keyframe.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Insertar Fotograma
+                        </p>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-kf-1"
+                                    data-video="videoskeyframe/keyframe.mp4">
+                                Video: Insertar fotogramas clave (Keyframes)
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-kf-1">
+                            <video src="videoskeyframe/keyframe.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>¿Cómo crear fotogramas clave en Blender?</h4>
+                            <ol>
+                                <li>Ubica el cabezal en el fotograma inicial (por ejemplo, fotograma <code>1</code>) dentro del <strong>Timeline</strong>.</li>
+                                <li>Selecciona el objeto y presiona la tecla <code>I</code> (o haz clic derecho sobre Location, Rotation o Scale) para insertar el keyframe inicial.</li>
+                                <li>Avanza a otro fotograma, mueve o rota el objeto y vuelve a presionar <code>I</code> para guardar la nueva pose.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="leccion-panel" id="kf-interpolacion">
+                        <h3 class="leccion-panel__titulo">Interpolación</h3>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-bresier"
+                                 data-modelo="Keyframe/interpolacionBresier.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Interpolación de Bresier
+                        </p>
+
+                        
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-lineal"
+                                 data-modelo="Keyframe/interpolacionLineal.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Interpolación Líneal
+                        </p>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-contante"
+                                 data-modelo="Keyframe/interpolacionConstant.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Interpolación constante
+                        </p>
+
+                        <div class="reproductor" id="reproductor-kf-3">
+                            <video src="videoskeyframe/interpolacion.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>Suavizado y ritmo del movimiento</h4>
+                            <ol>
+                                <li>Selecciona los keyframes en el <strong>Timeline</strong> o <strong>Graph Editor</strong> y presiona la tecla <code>T</code>.</li>
+                                <li>Elige <strong>Bézier</strong> para aceleraciones y frenados suaves, <strong>Linear</strong> para velocidad constante o <strong>Constant</strong> para cambios instantáneos.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="fisica" class="tab">
+
+            <div class="contenido contenido--leccion">
+
+                <div class="contenido__texto">
+                    <h2 class="contenido__titulo">Física (Rigid Body)</h2>
+                    <p class="contenido__descripcion">
+                        La simulación física calcula automáticamente gravedad, colisiones, rebotes y fricción entre objetos.
+                    </p>
+
+                    <div class="subtemas" id="botones-fisica">
+                        <button class="subtema__btn subtema__btn--activo" data-subtema="fis-bounciness">
+                            Bounciness
+                        </button>
+                        <button class="subtema__btn" data-subtema="fis-friccion">
+                            Fricción
+                        </button>
+                        <button class="subtema__btn" data-subtema="fis-damping">
+                            Damping
+                        </button>
+                        <button class="subtema__btn"
+                        data-subtema="fis-cellfracture">
+                        Cell Fracture
+                        </button>
+                    </div>
+                </div>
+
+                <div class="contenido__media">
+
+                    <article class="leccion-panel leccion-panel--activa" id="fis-bounciness">
+                        <h3 class="leccion-panel__titulo">Bounciness (Rebote)</h3>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-bouncinnes"
+                                 data-modelo="fisica/bouncinnes.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Simulacion Con bouncinnes
+                        </p>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-fis-1"
+                                    data-video="videosFisica/bouncinnes.mp4">
+                                Video: Configurar rebote en Rigid Body
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-fis-1">
+                            <video src="videosFisica/bouncinnes.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>¿Cómo funciona Bounciness?</h4>
+                            <ol>
+                                <li>Activa <strong>Rigid Body</strong> en la pestaña <strong>Physics Properties</strong> (tipo <strong>Active</strong> para el objeto que cae y <strong>Passive</strong> para el suelo).</li>
+                                <li>Despliega la sección <strong>Surface Response</strong> en ambos objetos y sube el valor de <strong>Bounciness</strong> entre <code>0.0</code> y <code>1.0</code>.</li>
+                                <li>Reproduce la simulación con la barra espaciadora para verificar la altura de cada rebote.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+                
+                    <article class="leccion-panel" id="fis-friccion">
+                        <h3 class="leccion-panel__titulo">Fricción</h3>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-friccion1"
+                                 data-modelo="fisica/friccion1.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Simulacion Con friccion en 1.
+                        </p>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-friccion2"
+                                 data-modelo="fisica/friccion2.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            Simulacion Con friccion en 0.
+                        </p>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-fis-2"
+                                    data-video="videosFisica/friccion.mp4">
+                                Video: Controlar deslizamiento y fricción
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-fis-2">
+                            <video src="videosFisica/friccion.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>¿Cómo afecta la fricción al movimiento?</h4>
+                            <ol>
+                                <li>Dentro de <strong>Surface Response</strong>, ajusta el parámetro <strong>Friction</strong>.</li>
+                                <li>Valores cercanos a <code>0.0</code> hacen que el objeto resbale como hielo; valores altos detienen el deslizamiento rápidamente al hacer contacto.</li>
+                            </ol>
+                        </div>
+                    </article>
+
+                  
+                    <article class="leccion-panel" id="fis-damping">
+                        <h3 class="leccion-panel__titulo"> Damping </h3>
+                        
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-rotationT"
+                                 data-modelo="fisica/traslation y rotation.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado">
+                            simulacion con traslation (verde) y rotation (rojo)
+                        </p>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-fis-3"
+                                    data-video="videosFisica/dampingtraslation.mp4">
+                                Video: Amortiguar traslación 
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-fis-3">
+                            <video src="videosFisica/dampingtraslation.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>Estabilizar simulaciones con Damping</h4>
+                            <ul>
+                                <li>Abre el apartado <strong>Dynamics</strong> dentro de <strong>Rigid Body</strong>.</li>
+                                <li>Controla qué tan rápido pierde velocidad lineal el objeto al desplazarse en línea recta por el espacio (ejes X, Y, Z).</li>
+                                <li>Un valor de 0.000 significa que el objeto no perderá velocidad por sí solo en el aire (como en el vacío), mientras que un valor alto (cercano a 1.000) hará que el objeto parezca moverse a través de un fluido denso</li>
+                            </ul>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>Uso de el Damping Rotation</h4>
+                            <p></p>
+                            
+                        </div>
+
+
+                        <div class="reproductor" id="reproductor-fis-3b">
+                            <video src="videosFisica/dampingrotation.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+
+                        <div class="explicacion-leccion">
+                            <h4>Estabilizar simulaciones con Damping</h4>
+                            <p>
+                                Controla qué tan rápido pierde velocidad angular el objeto, es decir, qué tan rápido deja de girar sobre sí mismo. <br>
+
+                                Con un valor bajo seguirá girando mucho tiempo; con un valor alto (como 0.500 o superior) dejará de rotar casi de inmediato y se estabilizará más rápido.
+                            </p>
+
+                        </div>
+                    </article>
+
+                    <article class="leccion-panel" id="fis-cellfracture">
+                    <h3 class="leccion-panel__titulo">Cell Fracture</h3>
+
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-keyframe-Cell"
+                                 data-modelo="fisica/cellfrature.glb">
+                            </div>
+                        </div>
+
+                    <div class="reproductor" id="reproductor-fis-4">
+                        <video src="videosFisica/CellFracture.mp4" controls playsinline preload="metadata"></video>
+                    </div>
+                    
+                    <div class="explicacion-leccion">
+                        <h4>Asi se logra hacer un cell fracture</h4>
+                        <p>Para fracturar un cubo en Blender y lograr que se rompa al chocar, primero activa el complemento Cell Fracture en Edit > Preferences > Add-ons, luego selecciona tu cubo y divídelo en piezas desde Object > Quick Effects > Cell Fracture ajustando la cantidad de fragmentos y ocultando o borrando el cubo original; después, selecciona todos los pedazos generados, asígnales la física Rigid Body en modo Active con forma de colisión Mesh (copiando la configuración a todas las piezas con Object > Rigid Body > Copy from Active).</p>
+                    </div>
+
+
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<section id="rigging" class="tab">
+
+            <div class="contenido contenido--leccion rigging">
+
+
+                <div class="contenido__texto">
+                    <h2 class="contenido__titulo">Rigging</h2>
+                    <p class="contenido__descripcion">
+                        Conoce cómo funciona el rigging en Blender o selecciona uno de los cuatro modelos para explorar su archivo 3D interactivo, ver sus videos explicativos y leer cómo se realizó.
+                    </p>
+
+                    <!-- Botones de explicación y de los 4 modelos (con ruta GLB directa en HTML) -->
+                    <div class="subtemas" id="botones-rigging">
+
+                        <button class="subtema__btn subtema__btn--activo"
+                                data-rigging-panel="explicacion"
+                                data-modelo-nombre="Explicación Rigging">
+                            Explicación Rigging
+                        </button>
+
+                        <button class="subtema__btn"
+                                data-rigging-panel="rigging-modelo-1"
+                                data-modelo-ruta="models/Lab4.glb"
+                                data-modelo-nombre="Modelo 1">
+                            Modelo 1
+                        </button>
+
+                        <button class="subtema__btn"
+                                data-rigging-panel="rigging-modelo-2"
+                                data-modelo-ruta="models/LAB_6.glb"
+                                data-modelo-nombre="Modelo 2">
+                            Modelo 2
+                        </button>
+
+                        <button class="subtema__btn"
+                                data-rigging-panel="rigging-modelo-3"
+                                data-modelo-ruta="models/Proyec.glb"
+                                data-modelo-nombre="Modelo 3">
+                            Modelo 3
+                        </button>
+
+                        <button class="subtema__btn"
+                                data-rigging-panel="rigging-modelo-4"
+                                data-modelo-ruta="models/lanzarmaschifof.glb"
+                                data-modelo-nombre="Modelo 4">
+                            Modelo 4
+                        </button>
+                    </div>
+
+                    <!-- Párrafos de explicación / "Cómo se hizo" que cambian según el botón -->
+                    <div class="rigging__procesos">
+
+                        <article class="rigging-proceso rigging-proceso--activo" id="explicacion-info">
+                            <h3 class="rigging__subtitulo">¿Cómo funciona el Rigging?</h3>
+                            <p>
+                                El rigging consiste en crear una estructura de huesos (Armature) y controles dentro de un modelo 3D y vincularla a la malla para poder deformarla y animarla de forma natural.
+                            </p>
+                            <p>
+                                Utiliza los dos videos de la derecha para repasar los conceptos clave de huesos, emparentado y pesos antes de explorar cada modelo.
+                            </p>
+                        </article>
+
+
+                        <article class="rigging-proceso" id="rigging-modelo-3-info">
+                            <h3 class="rigging__subtitulo">Cómo se hizo el Modelo 3</h3>
+                            <p>
+                                Para este modelo se integró el personaje con su estructura de huesos (<strong>Armature</strong>) en la escena de cancha y se combinaron <strong>3 animaciones</strong> distintas mediante el <strong>Nonlinear Animation (NLA Editor)</strong>, convirtiendo cada acción en una franja (<em>NLA Strip</em>) para ordenar la secuencia, sincronizar los tiempos y unir los movimientos de forma limpia sin encimar fotogramas clave.
+                            </p>
+                            <p>
+                                El balón acompaña esa secuencia: bota mientras el personaje avanza, lo recoge con las dos manos, lo lanza y entra por el aro, pasa por la red y rebota hasta quedar quieto. Su trayectoria se calculó con un script de Python en Blender (gravedad, ángulo de entrada al aro y rebotes) y se horneó a fotogramas clave en su propia franja NLA.
+                            </p>
+                        </article>
+
+                        <article class="rigging-proceso" id="rigging-modelo-4-info">
+                            <h3 class="rigging__subtitulo">Cómo se hizo el Modelo 4</h3>
+                            <p>
+                                Para este modelo se empleó la restricción <strong>Child Of</strong> en Blender para vincular temporalmente un objeto al movimiento y rotación de un hueso o control del rig dentro de la escena, permitiendo que el objeto siga la acción del personaje con precisión (como sujetar o lanzar un elemento) y horneando luego el movimiento a fotogramas clave para conservarlo estable al exportar a <strong>.glb</strong>.
+                            </p>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- LADO DERECHO: Visor 3D + Videos explicativos -->
+                <div class="contenido__media">
+
+                    <!-- Bloque del visor 3D (se oculta en Explicación Rigging) -->
+                    <div id="visor-rigging-bloque" style="display: none;">
+                        <div class="visor visor--3d">
+                            <div class="visor__modelo"
+                                 id="visor-rigging"
+                                 data-modelo="models/Lab4.glb">
+                            </div>
+                        </div>
+
+                        <p class="modelo-seleccionado" id="nombre-modelo-rigging">
+                            Explicación Rigging
+                        </p>
+                    </div>
+
+                    <!-- 2 Videos explicativos generales de cómo funciona el Rigging -->
+                    <div class="rigging-videos-panel rigging-videos-panel--activo" id="explicacion-videos">
+                        <h3 class="rigging__subtitulo">Videos: ¿Cómo funciona el Rigging?</h3>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-rigging-explicacion"
+                                    data-video="rigging/Rigging.mp4">
+                                Video 1: 
+                            </button>
+                            <button class="video__btn"
+                                    data-visor-video="reproductor-rigging-explicacion"
+                                    data-video="rigging/rigging2.mp4">
+                                Video 2: 
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-rigging-explicacion">
+                            <video src="rigging/Rigging.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+                    </div>
+
+                   
+                    <div class="rigging-videos-panel" id="rigging-modelo-4-videos">
+                        <h3 class="rigging__subtitulo">Videos explicativos - Modelo 4</h3>
+
+                        <div class="lista-videos">
+                            <button class="video__btn video__btn--activo"
+                                    data-visor-video="reproductor-rigging-4"
+                                    data-video="models/chifofmas.mp4">
+                                Video 1: Proceso de el child of
+                            </button>
+                        </div>
+
+                        <div class="reproductor" id="reproductor-rigging-4">
+                            <video src="models/chifofmas.mp4" controls playsinline preload="metadata"></video>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="modelos" class="tab">
+
+            <div class="contenido contenido--simple">
+                <h2 class="contenido__titulo">Modelos</h2>
+                <p class="contenido__descripcion">
+                    Galería general de los modelos 3D desarrollados en Blender para el proyecto Anima3D.
+                </p>
+
+                <div class="temas__grid">
+                    <div class="tema-card">
+                        <strong>Modelo 1</strong>
+                        <button type="button"
+                                class="panel__ir"
+                                data-url="https://drive.google.com/drive/folders/1S_KggAjVpTGw8PHN_r7PiXa8-CWKvr8M?usp=drive_link"
+                                onclick="window.open(this.dataset.url, '_blank', 'noopener,noreferrer')">
+                            Descargar modelo
+                        </button>
+                    </div>
+
+                    <div class="tema-card">
+                        <strong>Modelo 2</strong>
+                        <button type="button"
+                                class="panel__ir"
+                                data-url="https://drive.google.com/drive/folders/13qGAaxiHqhwR5dYTnO3TrRwgr11Boke7?usp=drive_link"
+                                onclick="window.open(this.dataset.url, '_blank', 'noopener,noreferrer')">
+                            Descargar modelo
+                        </button>
+                    </div>
+
+                    <div class="tema-card">
+                        <strong>Modelo 3</strong>
+                        <button type="button"
+                                class="panel__ir"
+                                data-url="https://drive.google.com/drive/folders/1PY5NlyOzYlmWqRKivybMtmXHWInY_OSh?usp=sharing"
+                                onclick="window.open(this.dataset.url, '_blank', 'noopener,noreferrer')">
+                            Descargar modelo
+                        </button>
+                    </div>
+
+                    <div class="tema-card">
+                        <strong>Modelo 4</strong>
+                        <button type="button"
+                                class="panel__ir"
+                                data-url="models/lanzarmaschifof.glb"
+                                onclick="window.open(this.dataset.url, '_blank', 'noopener,noreferrer')">
+                            Descargar modelo
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section id="acerca" class="tab">
+
+            <div class="contenido contenido--simple">
+                <h2 class="contenido__titulo">Acerca de Anima<span class="logo__3d">3D</span></h2>
+                <p class="contenido__descripcion">
+                    Plataforma educativa interactiva desarrollada para enseñar los fundamentos de la animación digital en Blender, combinando guías paso a paso, videos demostrativos y modelos 3D en tiempo real.
+                </p>
+
+                <div class="temas__grid">
+                    <div class="tema-card">
+                        <strong>¿De qué trata el proyecto?</strong>
+                        <p>
+                            Anima3D reúne las técnicas esenciales del flujo de trabajo en 3D —desde materiales y texturas hasta animación por keyframes, simulaciones físicas y rigging— en un entorno web accesible e interactivo.
+                        </p>
+                    </div>
+
+                    <div class="tema-card">
+                        <strong>Objetivo</strong>
+                        <p>
+                            Facilitar el aprendizaje práctico de Blender permitiendo visualizar cada concepto tanto en video como manipulando directamente las escenas 3D desde el navegador.
+                        </p>
+                    </div>
+
+                    <div class="tema-card">
+                        <strong>Tecnologías utilizadas</strong>
+                        <ul class="panel__lista">
+                            <li class="panel__item">Blender (Modelado, físicas, rigging y exportación GLB)</li>
+                            <li class="panel__item">HTML5, CSS3 y JavaScript</li>
+                            <li class="panel__item">Three.js (Visores 3D interactivos en web)</li>
+                        </ul>
+                    </div>
+
+                    <div class="tema-card">
+                        <strong>Créditos y desarrollo</strong>
+                        <p>
+                            Proyecto desarrollado para la asignatura de Animación Digital. Incluye modelos originales exportados en formato <code>.glb</code> listos para explorar y descargar.
+                        </p>
+                    </div>
+                    <div class="tema-card">
+                        <strong>Créditos y equipo de desarrollo</strong>
+                        <p>
+                            Proyecto desarrollado para la asignatura de Animación Digital por:
+                        </p>
+                        <ul class="panel__lista">
+                            <li class="panel__item"><strong>Caceres Jorleni</strong> </li>
+                            <li class="panel__item"><strong>Rodriguez Lysmarie</strong> </li>
+                            <li class="panel__item"><strong>Cumming Valerie</strong> </li>
+                            <li class="panel__item"><strong>Campines Kevin</strong> </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+
+    <script type="module" src="main.js"></script>
+
+</body>
+
+</html>
